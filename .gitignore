@@ -39,3 +39,6 @@ out/
 
 
 *.yml
+
+settings.local.json
+.claude/agent-memory/
